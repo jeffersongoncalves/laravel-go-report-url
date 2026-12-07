@@ -2,6 +2,10 @@
 
 # Laravel Go Report URL
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-report-url?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-report-url/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-report-url/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-report-url/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-report-url?style=flat-square)](LICENSE.md)
+
 Expiring, signed download links for generated reports in [Laravel for Go](https://go.laravel.com):
 
 - `Store` writes a file to a storage disk as `<directory>/<uuid>/<file name>` and records it;
