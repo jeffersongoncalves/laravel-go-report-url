@@ -2,6 +2,7 @@ package reporturl_test
 
 import (
 	"net/url"
+	"strconv"
 	"strings"
 	"testing"
 	"time"
@@ -20,6 +21,10 @@ type User struct {
 	Email    string
 	Password string
 }
+
+func (u User) AuthIdentifier() string    { return strconv.FormatInt(u.ID, 10) }
+func (u User) AuthPassword() string      { return u.Password }
+func (u User) AuthRememberToken() string { return "" }
 
 func newApp(t *testing.T) *laraveltest.Client {
 	t.Helper()
